@@ -42,7 +42,7 @@ index d8ad1cdcb..e37893d50 100644
 + 	help
 + 	    Enable extra security check for map fd access	    
  	   
-diff --git a/kernel/bpf/container_helper.h b/kernel/bpf/container_helper.h
+diff --git a/include/linux/container_helper.h b/include/linux/container_helper.h
 new file mode 100644
 index 000000000..f4ce75fcf
 --- /dev/null
